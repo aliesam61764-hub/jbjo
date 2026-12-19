@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "wireless_lamp",
+  "version": "${version}",
+  "name": "Wireless Lamp",
+  "description": "Control ceiling lamps wirelessly with a wall light switch — no ugly redstone wiring outside your house!",
+  "authors": [
+    "Wireless Lamp Mod"
+  ],
+  "license": "MIT",
+  "icon": "assets/wireless_lamp/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.wirelesslamp.WirelessLampMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "lit=false": { "model": "wireless_lamp:block/ceiling_lamp_off" },
+    "lit=true":  { "model": "wireless_lamp:block/ceiling_lamp_on" }
+  }
+}

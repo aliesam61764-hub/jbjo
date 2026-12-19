@@ -1,0 +1,12 @@
+{
+  "block.wireless_lamp.ceiling_lamp": "Ceiling Lamp",
+  "block.wireless_lamp.wall_switch": "Wall Light Switch",
+  "item.wireless_lamp.linker_tool": "Wireless Linker",
+  "message.wireless_lamp.switch_selected": "Switch selected at (%s, %s, %s) — click a lamp to link!",
+  "message.wireless_lamp.no_switch_selected": "Right-click a Wall Light Switch first!",
+  "message.wireless_lamp.switch_unloaded": "The selected switch chunk is not loaded.",
+  "message.wireless_lamp.switch_missing": "The selected switch was removed.",
+  "message.wireless_lamp.lamp_linked": "Lamp linked! (Total: %s)",
+  "message.wireless_lamp.lamp_unlinked": "Lamp unlinked from switch.",
+  "message.wireless_lamp.selection_cleared": "Switch selection cleared."
+}

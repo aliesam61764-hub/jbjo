@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "wireless_lamp:item/wall_switch"
+  }
+}

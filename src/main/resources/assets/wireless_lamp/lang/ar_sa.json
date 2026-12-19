@@ -1,0 +1,12 @@
+{
+  "block.wireless_lamp.ceiling_lamp": "لمبة سقف",
+  "block.wireless_lamp.wall_switch": "مفتاح كهرباء",
+  "item.wireless_lamp.linker_tool": "أداة الربط اللاسلكي",
+  "message.wireless_lamp.switch_selected": "تم اختيار المفتاح (%s, %s, %s) — اضغط على لمبة للربط!",
+  "message.wireless_lamp.no_switch_selected": "اضغط كليك يمين على مفتاح الكهرباء الأول!",
+  "message.wireless_lamp.switch_unloaded": "منطقة المفتاح مش محملة دلوقتي.",
+  "message.wireless_lamp.switch_missing": "المفتاح المختار اتشال.",
+  "message.wireless_lamp.lamp_linked": "تم ربط اللمبة! (الإجمالي: %s)",
+  "message.wireless_lamp.lamp_unlinked": "تم فك ربط اللمبة من المفتاح.",
+  "message.wireless_lamp.selection_cleared": "تم مسح اختيار المفتاح."
+}

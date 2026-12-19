@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "wireless_lamp:block/wall_switch_off" },
+    "facing=south,lit=false": { "model": "wireless_lamp:block/wall_switch_off", "y": 180 },
+    "facing=east,lit=false":  { "model": "wireless_lamp:block/wall_switch_off", "y": 90 },
+    "facing=west,lit=false":  { "model": "wireless_lamp:block/wall_switch_off", "y": 270 },
+    "facing=north,lit=true":  { "model": "wireless_lamp:block/wall_switch_on" },
+    "facing=south,lit=true":  { "model": "wireless_lamp:block/wall_switch_on", "y": 180 },
+    "facing=east,lit=true":   { "model": "wireless_lamp:block/wall_switch_on", "y": 90 },
+    "facing=west,lit=true":   { "model": "wireless_lamp:block/wall_switch_on", "y": 270 }
+  }
+}

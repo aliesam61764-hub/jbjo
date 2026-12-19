@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " Q ",
+    " B ",
+    " R "
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "B": "minecraft:stone_button",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "wireless_lamp:wall_switch",
+    "count": 2
+  }
+}

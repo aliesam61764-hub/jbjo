@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "front": "wireless_lamp:block/wall_switch_off",
+    "particle": "wireless_lamp:block/wall_switch_off"
+  },
+  "elements": [
+    {
+      "from": [4, 4, 14],
+      "to": [12, 12, 16],
+      "faces": {
+        "north": { "texture": "#front" },
+        "south": { "texture": "#front" },
+        "west":  { "texture": "#front" },
+        "east":  { "texture": "#front" },
+        "up":    { "texture": "#front" },
+        "down":  { "texture": "#front" }
+      }
+    }
+  ]
+}

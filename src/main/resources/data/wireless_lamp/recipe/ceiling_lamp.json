@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "GGG",
+    " D "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "G": "minecraft:glass",
+    "D": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "wireless_lamp:ceiling_lamp",
+    "count": 2
+  }
+}
